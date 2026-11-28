@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="86" viewBox="0 0 900 86" role="img" aria-label="Visit Darryll Eral full portfolio at www.darrylleral.tech">
+  <defs>
+    <style>
+      .kicker { font: 500 9px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 1.8px; fill: #525252; }
+      .title { font: 600 17px 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; letter-spacing: -0.35px; fill: #090909; }
+      .url { font: 600 12px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 1.2px; fill: #090909; }
+      .pulse { animation: pulse 2.2s ease-in-out infinite; }
+      @keyframes pulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="898" height="84" rx="20" fill="#fafafa" stroke="#fafafa" stroke-width="1.2"/>
+  <!-- Minimal circular studio icon -->
+  <circle cx="48" cy="43" r="19" fill="none" stroke="#090909" stroke-opacity="0.24" stroke-width="1.2"/>
+  <circle cx="48" cy="43" r="9" fill="none" stroke="#090909" stroke-width="1.4"/>
+  <ellipse cx="48" cy="43" rx="4.2" ry="9" fill="none" stroke="#090909" stroke-width="1.2"/>
+  <line x1="39" y1="43" x2="57" y2="43" stroke="#090909" stroke-width="1.2"/>
+
+  <text x="82" y="34" class="kicker">PRIMARY SHOWCASE  ·  PORTFOLIO &amp; RÉSUMÉ</text>
+  <text x="82" y="57" class="title">Explore full archive, 35 certificates &amp; interactive studio</text>
+
+  <!-- Right pill -->
+  <rect x="652" y="24" width="222" height="38" rx="19" fill="none" stroke="#090909" stroke-opacity="0.28" stroke-width="1.2"/>
+  <circle cx="672" cy="43" r="3" fill="#090909" class="pulse"/>
+  <text x="770" y="47" text-anchor="middle" class="url">DARRYLLERAL.TECH ↗</text>
+</svg>

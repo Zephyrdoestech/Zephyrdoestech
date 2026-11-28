@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="356" viewBox="0 0 900 356" role="img" aria-label="Darryll Eral technology stack and focus areas">
+  <defs>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0a0a0a" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#0a0a0a" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0a0a0a" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clipCard">
+      <rect x="1" y="1" width="898" height="354" rx="24"/>
+    </clipPath>
+    <style>
+      .kicker { font: 500 9.5px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 1.8px; fill: #8a8a8a; }
+      .heading { font: 500 20px 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; letter-spacing: -0.6px; fill: #0a0a0a; }
+      .pulse { animation: pulse 2.4s ease-in-out infinite; }
+      .sweeper { animation: sweep 8s ease-in-out infinite; }
+      @keyframes pulse { 0%, 100% { opacity: 0.3; } 50% { opacity: 1; } }
+      @keyframes sweep { 0% { transform: translateX(-260px); } 100% { transform: translateX(1160px); } }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="354" rx="24" fill="#f7f7f6" stroke="#cfcfcc" stroke-width="1.2"/>
+
+  <!-- Header -->
+  <text x="36" y="34" class="kicker">03 — TECH STACK &amp; CRAFT</text>
+  <text x="36" y="64" class="heading">Tools &amp; technologies I ship with.</text>
+  <circle cx="690" cy="41" r="3" fill="#0a0a0a" class="pulse"/>
+  <text x="864" y="44.5" text-anchor="end" class="kicker">BUILD  ·  LEARN  ·  SHIP</text>
+  <line x1="28" y1="80" x2="872" y2="80" stroke="#e5e5e3" stroke-width="1"/>
+
+  <!-- 4-Column Stack Bento -->
+    <g>
+    <rect x="36" y="98" width="198" height="218" rx="16" fill="#ffffff" stroke="#cfcfcc" stroke-width="1"/>
+    <text x="52" y="122" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" letter-spacing="1.4" fill="#8a8a8a">01</text>
+    <text x="218" y="122" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8a8a8a" opacity="0.55">+</text>
+    <text x="52" y="142" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" letter-spacing="1.1" fill="#0a0a0a">WEB &amp; FRONTEND</text>
+    <line x1="52" y1="150" x2="218" y2="150" stroke="#e5e5e3" stroke-width="1"/>
+    <rect x="52.0" y="158.0" width="62.8" height="24.0" rx="12.0" fill="#f7f7f6" stroke="#cfcfcc" stroke-width="1"/>
+  <text x="83.4" y="173.5" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" fill="#0a0a0a">Next.js</text>
+  <rect x="120.8" y="158.0" width="50.9" height="24.0" rx="12.0" fill="#f7f7f6" stroke="#cfcfcc" stroke-width="1"/>
+  <text x="146.2" y="173.5" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" fill="#0a0a0a">React</text>
+  <rect x="52.0" y="189.0" width="80.8" height="24.0" rx="12.0" fill="#f7f7f6" stroke="#cfcfcc" stroke-width="1"/>
+  <text x="92.4" y="204.5" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" fill="#0a0a0a">TypeScript</text>
+  <rect x="52.0" y="220.0" width="80.8" height="24.0" rx="12.0" fill="#f7f7f6" stroke="#cfcfcc" stroke-width="1"/>
+  <text x="92.4" y="235.5" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" fill="#0a0a0a">JavaScript</text>
+  <rect x="138.8" y="220.0" width="50.9" height="24.0" rx="12.0" fill="#f7f7f6" stroke="#cfcfcc" stroke-width="1"/>
+  <text x="164.2" y="235.5" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" fill="#0a0a0a">HTML5</text>
+  <rect x="52.0" y="251.0" width="44.9" height="24.0" rx="12.0" fill="#f7f7f6" stroke="#cfcfcc" stroke-width="1"/>
+  <text x="74.5" y="266.5" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" fill="#0a0a0a">CSS3</text>
+  <rect x="102.9" y="251.0" width="68.8" height="24.0" rx="12.0" fill="#f7f7f6" stroke="#cfcfcc" stroke-width="1"/>
+  <text x="137.3" y="266.5" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" fill="#0a0a0a">Tailwind</text>
+  </g>  <g>
+    <rect x="246" y="98" width="198" height="218" rx="16" fill="#ffffff" stroke="#cfcfcc" stroke-width="1"/>
+    <text x="262" y="122" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" letter-spacing="1.4" fill="#8a8a8a">02</text>
+    <text x="428" y="122" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8a8a8a" opacity="0.55">+</text>
+    <text x="262" y="142" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" letter-spacing="1.1" fill="#0a0a0a">DATA &amp; CLOUD</text>
+    <line x1="262" y1="150" x2="428" y2="150" stroke="#e5e5e3" stroke-width="1"/>
+    <rect x="262.0" y="158.0" width="38.9" height="24.0" rx="12.0" fill="#f7f7f6" stroke="#cfcfcc" stroke-width="1"/>
+  <text x="281.4" y="173.5" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" fill="#0a0a0a">AWS</text>
+  <rect x="306.9" y="158.0" width="56.9" height="24.0" rx="12.0" fill="#f7f7f6" stroke="#cfcfcc" stroke-width="1"/>
+  <text x="335.3" y="173.5" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" fill="#0a0a0a">SQLite</text>
+  <rect x="262.0" y="189.0" width="68.8" height="24.0" rx="12.0" fill="#f7f7f6" stroke="#cfcfcc" stroke-width="1"/>
+  <text x="296.4" y="204.5" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" fill="#0a0a0a">Supabase</text>
+  <rect x="336.8" y="189.0" width="50.9" height="24.0" rx="12.0" fill="#f7f7f6" stroke="#cfcfcc" stroke-width="1"/>
+  <text x="362.2" y="204.5" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" fill="#0a0a0a">XAMPP</text>
+  <rect x="262.0" y="220.0" width="44.9" height="24.0" rx="12.0" fill="#f7f7f6" stroke="#cfcfcc" stroke-width="1"/>
+  <text x="284.4" y="235.5" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" fill="#0a0a0a">Java</text>
+  <rect x="312.9" y="220.0" width="74.8" height="24.0" rx="12.0" fill="#f7f7f6" stroke="#cfcfcc" stroke-width="1"/>
+  <text x="350.3" y="235.5" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" fill="#0a0a0a">REST APIs</text>
+  </g>  <g>
+    <rect x="456" y="98" width="198" height="218" rx="16" fill="#ffffff" stroke="#cfcfcc" stroke-width="1"/>
+    <text x="472" y="122" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" letter-spacing="1.4" fill="#8a8a8a">03</text>
+    <text x="638" y="122" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8a8a8a" opacity="0.55">+</text>
+    <text x="472" y="142" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" letter-spacing="1.1" fill="#0a0a0a">WORKFLOW &amp; OPS</text>
+    <line x1="472" y1="150" x2="638" y2="150" stroke="#e5e5e3" stroke-width="1"/>
+    <rect x="472.0" y="158.0" width="38.9" height="24.0" rx="12.0" fill="#f7f7f6" stroke="#cfcfcc" stroke-width="1"/>
+  <text x="491.4" y="173.5" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" fill="#0a0a0a">Git</text>
+  <rect x="516.9" y="158.0" width="56.9" height="24.0" rx="12.0" fill="#f7f7f6" stroke="#cfcfcc" stroke-width="1"/>
+  <text x="545.4" y="173.5" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" fill="#0a0a0a">GitHub</text>
+  <rect x="472.0" y="189.0" width="62.8" height="24.0" rx="12.0" fill="#f7f7f6" stroke="#cfcfcc" stroke-width="1"/>
+  <text x="503.4" y="204.5" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" fill="#0a0a0a">VS Code</text>
+  <rect x="540.8" y="189.0" width="56.9" height="24.0" rx="12.0" fill="#f7f7f6" stroke="#cfcfcc" stroke-width="1"/>
+  <text x="569.2" y="204.5" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" fill="#0a0a0a">Vercel</text>
+  <rect x="472.0" y="220.0" width="68.8" height="24.0" rx="12.0" fill="#f7f7f6" stroke="#cfcfcc" stroke-width="1"/>
+  <text x="506.4" y="235.5" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" fill="#0a0a0a">Tech Ops</text>
+  <rect x="546.8" y="220.0" width="50.9" height="24.0" rx="12.0" fill="#f7f7f6" stroke="#cfcfcc" stroke-width="1"/>
+  <text x="572.2" y="235.5" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" fill="#0a0a0a">Agile</text>
+  </g>  <g>
+    <rect x="666" y="98" width="198" height="218" rx="16" fill="#ffffff" stroke="#cfcfcc" stroke-width="1"/>
+    <text x="682" y="122" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" letter-spacing="1.4" fill="#8a8a8a">04</text>
+    <text x="848" y="122" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#8a8a8a" opacity="0.55">+</text>
+    <text x="682" y="142" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" letter-spacing="1.1" fill="#0a0a0a">FOCUS AREAS</text>
+    <line x1="682" y1="150" x2="848" y2="150" stroke="#e5e5e3" stroke-width="1"/>
+    <rect x="682.0" y="158.0" width="80.8" height="24.0" rx="12.0" fill="#f7f7f6" stroke="#cfcfcc" stroke-width="1"/>
+  <text x="722.4" y="173.5" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" fill="#0a0a0a">Full-Stack</text>
+  <rect x="682.0" y="189.0" width="80.8" height="24.0" rx="12.0" fill="#f7f7f6" stroke="#cfcfcc" stroke-width="1"/>
+  <text x="722.4" y="204.5" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" fill="#0a0a0a">Mobile Dev</text>
+  <rect x="768.8" y="189.0" width="68.8" height="24.0" rx="12.0" fill="#f7f7f6" stroke="#cfcfcc" stroke-width="1"/>
+  <text x="803.2" y="204.5" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" fill="#0a0a0a">Game Dev</text>
+  <rect x="682.0" y="220.0" width="80.8" height="24.0" rx="12.0" fill="#f7f7f6" stroke="#cfcfcc" stroke-width="1"/>
+  <text x="722.4" y="235.5" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" fill="#0a0a0a">AI Systems</text>
+  <rect x="768.8" y="220.0" width="68.8" height="24.0" rx="12.0" fill="#f7f7f6" stroke="#cfcfcc" stroke-width="1"/>
+  <text x="803.2" y="235.5" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.8" fill="#0a0a0a">Security</text>
+  </g>
+
+  <!-- Subtle Footer Micro Caption -->
+  <text x="450" y="339" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" letter-spacing="2.2" fill="#8a8a8a">NEXT.JS  ·  TYPESCRIPT  ·  AWS  ·  SQLITE  ·  TAILWIND  ·  CYBERSECURITY</text>
+
+  <!-- Subtle Editorial Light Sweep -->
+  <g clip-path="url(#clipCard)">
+    <rect x="0" y="0" width="200" height="356" fill="url(#sweep)" class="sweeper"/>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="122" viewBox="0 0 900 122" role="img" aria-label="Buy me a coffee please — GCash donation channel">
+  <defs>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.8" fill="#ffffff" fill-opacity="0.10"/>
+    </pattern>
+    <style>
+      .kicker { font: 500 9.5px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 2px; fill: #666666; }
+      .title { font: 600 22px 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; letter-spacing: -0.5px; fill: #fafafa; }
+      .sub { font: 500 9.5px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 1.6px; fill: #a3a3a3; }
+      .pulse { animation: pulse 2.2s ease-in-out infinite; }
+      @keyframes pulse { 0%, 100% { opacity: 0.3; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="898" height="120" rx="22" fill="#090909" stroke="#363636" stroke-width="1.2"/>
+  <rect x="1" y="1" width="898" height="120" rx="22" fill="url(#dots)" opacity="0.55"/>
+  <text x="32" y="32" class="kicker">07 — SUPPORT CHANNEL</text>
+  <text x="868" y="32" text-anchor="end" class="kicker">GCASH / INSTAPAY</text>
+  <text x="450" y="69" text-anchor="middle" class="title">Buy me a coffee please 🥹</text>
+  <circle cx="304" cy="94.5" r="2.8" fill="#fafafa" class="pulse"/>
+  <text x="458" y="98" text-anchor="middle" class="sub">SCAN QR BELOW TO FUEL MORE BUILDS</text>
+</svg>

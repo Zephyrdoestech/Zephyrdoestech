@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="88" viewBox="0 0 900 88" role="img" aria-label="Let's build something worth speaking about.">
+  <defs>
+    <style>
+      .kicker { font: 500 9.5px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 2px; fill: #8a8a8a; }
+      .title { font: 500 22px 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; letter-spacing: -0.65px; fill: #0a0a0a; }
+      .tag { font: 500 9px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 1.4px; fill: #8a8a8a; }
+      .pulse { animation: pulse 2.4s ease-in-out infinite; }
+      @keyframes pulse { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+  <line x1="8" y1="12" x2="892" y2="12" stroke="#cfcfcc" stroke-width="1"/>
+  <text x="10" y="38" class="kicker">06 — COLLABORATIONS &amp; CONTACT</text>
+  <text x="10" y="68" class="title">Let's build something worth speaking about.</text>
+  <circle cx="809.2" cy="34.5" r="2.6" fill="#0a0a0a" class="pulse"/>
+  <text x="890" y="38" text-anchor="end" class="tag">AVAILABLE</text>
+  <text x="890" y="66" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#8a8a8a" opacity="0.65">+</text>
+</svg>

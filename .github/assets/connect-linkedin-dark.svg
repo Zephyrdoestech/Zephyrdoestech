@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="436" height="88" viewBox="0 0 436 88" role="img" aria-label="LinkedIn — in/darryll-eral-a64140282">
+  <defs>
+    <style>
+      .idx { font: 500 9px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 1.2px; fill: #666666; }
+      .name { font: 600 15px 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; letter-spacing: -0.25px; fill: #fafafa; }
+      .sub { font: 400 10.5px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 0.3px; fill: #a3a3a3; }
+      .arrow { font: 500 16px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #fafafa; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="434" height="86" rx="18" fill="#121212" stroke="#363636" stroke-width="1.2"/>
+  <rect x="20" y="21" width="46" height="46" rx="13" fill="#090909" stroke="#363636" stroke-width="1"/>
+  <rect x="32" y="33" width="22" height="22" rx="4.5" fill="none" stroke="#fafafa" stroke-width="1.6"/><text x="43" y="49" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="700" fill="#fafafa">in</text>
+  <text x="82" y="32" class="idx">02 / PROFESSIONAL</text>
+  <text x="82" y="51" class="name">LinkedIn</text>
+  <text x="82" y="68" class="sub">in/darryll-eral-a64140282</text>
+  <circle cx="394" cy="44" r="16" fill="#090909" stroke="#363636" stroke-width="1"/>
+  <text x="394" y="49" text-anchor="middle" class="arrow">↗</text>
+</svg>
